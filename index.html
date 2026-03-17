@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumora - Kituri de Birou Premium</title>
+    <meta name="description" content="Lumora oferă kituri de birou premium pentru elevi, studenți și profesioniști. Produse personalizate, design inovator și calitate superioară.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2563eb",
+                        secondary: "#1e40af",
+                        accent: "#3b82f6",
+                        dark: "#1e293b",
+                        light: "#f8fafc"
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'heading': ['Montserrat', 'sans-serif']
+                    },
+                    spacing: {
+                        '128': '32rem',
+                        '144': '36rem'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .section-padding {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+        @media (max-width: 768px) {
+            .section-padding {
+                padding-top: 3rem;
+                padding-bottom: 3rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="flex items-center space-x-3">
+    <img src="images/lumora-logo.jpeg"
+         alt="Lumora Logo"
+         class="h-10 w-auto object-contain">
+
+    <span class="text-2xl font-heading font-bold text-dark">Lumora</span>
+</a>
+                
+                <ul id="nav-list" class="hidden md:flex space-x-8"></ul>
+                
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-primary">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <ul id="mobile-nav-list" class="space-y-3"></ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white section-padding">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl font-heading font-bold mb-6">Kituri de Birou Premium pentru Productivitate Maximă</h1>
+                <p class="text-xl mb-8 opacity-90">Transformă spațiul tău de lucru cu soluții inovatoare și personalizate pentru elevi, studenți și profesioniști</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#produse" class="bg-white text-primary font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 transition duration-300">Descoperă Produsele</a>
+                    <a href="#contact" class="bg-transparent border-2 border-white text-white font-semibold px-8 py-3 rounded-lg hover:bg-white hover:text-primary transition duration-300">Contactează-ne</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Company -->
+    <section id="despre" class="section-padding bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-dark mb-4">Despre Lumora</h2>
+                <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">O companie inovatoare dedicată îmbunătățirii experienței de lucru prin soluții inteligente și personalizate</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-heading font-semibold mb-4">Prezentarea Firmei</h3>
+                    <div class="space-y-4">
+                        <div class="bg-light p-6 rounded-lg">
+                            <h4 class="font-semibold text-primary mb-2">Forma juridică</h4>
+                            <p>Societate cu răspundere limitată (SRL)</p>
+                        </div>
+                        <div class="bg-light p-6 rounded-lg">
+                            <h4 class="font-semibold text-primary mb-2">Locație</h4>
+                            <p>Sediu central: Pitești Hub, Argeș, România</p>
+                        </div>
+                        <div class="bg-light p-6 rounded-lg">
+                            <h4 class="font-semibold text-primary mb-2">Data lansării</h4>
+                            <p>Septembrie 2028</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="bg-gray-100 rounded-xl p-8">
+                        <h3 class="text-2xl font-heading font-semibold mb-6">Structura Echipei</h3>
+                        <div id="team-grid" class="grid grid-cols-2 gap-4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produse" class="section-padding bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-dark mb-4">Produsele Noastre</h2>
+                <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Kituri complete de birou care combină funcționalitatea cu designul premium</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-r from-blue-100 to-blue-200 flex items-center justify-center">
+                        <i class="fas fa-lightbulb text-6xl text-primary opacity-50"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-heading font-semibold mb-3">Lampă de Birou LED</h3>
+                        <p class="text-gray-600 mb-4">Iluminare optimă pentru ore lungi de lucru, cu reglaj intensitate și temperatură de culoare</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-r from-green-100 to-green-200 flex items-center justify-center">
+                        <i class="fas fa-headphones text-6xl text-primary opacity-50"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-heading font-semibold mb-3">Suport pentru Căști Wireless</h3>
+                        <p class="text-gray-600 mb-4">Cu încărcare wireless integrată, menține căștile organizate și încărcate</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-r from-purple-100 to-purple-200 flex items-center justify-center">
+                        <i class="fas fa-mobile-alt text-6xl text-primary opacity-50"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-heading font-semibold mb-3">Suport pentru Telefon</h3>
+                        <p class="text-gray-600 mb-4">Poziționare ergonomică cu încărcare rapidă și organizare cabluri</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <h3 class="text-2xl font-heading font-semibold mb-6 text-center">Personalizare Avansată</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-semibold text-primary mb-3">Opțiuni de Personalizare</h4>
+                        <ul id="customization-list" class="space-y-2"></ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-primary mb-3">Beneficii</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                                <span>Materiale ecologice (plastic reciclat)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                                <span>Economisire semnificativă de bani pentru clienți</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                                <span>Reducere a deșeurilor electronice</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Financial Projections -->
+    <section id="finante" class="section-padding bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-dark mb-4">Proiecții Financiare</h2>
+                <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Planificare strategică pentru creștere sustenabilă în primii 3 ani</p>
+            </div>
+            
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-white border border-gray-200 rounded-lg overflow-hidden">
+                    <thead class="bg-primary text-white">
+                        <tr id="financial-header"></tr>
+                    </thead>
+                    <tbody id="financial-data"></tbody>
+                </table>
+            </div>
+            
+            <div class="mt-12 grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-light rounded-xl">
+                    <div class="text-4xl font-bold text-primary mb-2">2280</div>
+                    <div class="font-semibold">Clienți estimați (Anul 1)</div>
+                </div>
+                <div class="text-center p-6 bg-light rounded-xl">
+                    <div class="text-4xl font-bold text-primary mb-2">296.940 RON</div>
+                    <div class="font-semibold">Profit net estimat (Anul 1)</div>
+                </div>
+                <div class="text-center p-6 bg-light rounded-xl">
+                    <div class="text-4xl font-bold text-primary mb-2">1.142.113 RON</div>
+                    <div class="font-semibold">Profit total (3 ani)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SWOT Analysis -->
+    <section id="swot" class="section-padding bg-gradient-to-r from-dark to-gray-800 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold mb-4">Analiza SWOT</h2>
+                <div class="w-24 h-1 bg-accent mx-auto mb-6"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6">
+                    <h3 class="text-2xl font-heading font-semibold mb-4 text-accent">Puncte Tari</h3>
+                    <ul id="strengths-list" class="space-y-3"></ul>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6">
+                    <h3 class="text-2xl font-heading font-semibold mb-4 text-red-400">Puncte Slabe</h3>
+                    <ul id="weaknesses-list" class="space-y-3"></ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-dark mb-4">Contact</h2>
+                <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-2xl font-heading font-semibold mb-6">Informații de Contact</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">Adresă</h4>
+                                    <p class="text-gray-600">Pitești Hub, Argeș, România</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-envelope text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">Email</h4>
+                                    <p class="text-gray-600">contact@lumora.ro</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-users text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">Școala de Proveniență</h4>
+                                    <p class="text-gray-600">Colegiul Național "Alexandru Odobescu"</p>
+                                    <p class="text-gray-600 text-sm mt-1">Profesor coordonator: Badea Daniela</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-heading font-semibold mb-6">Echipa DeskLab</h3>
+                        <div id="team-details" class="space-y-4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <img src="images/lumora-logo.jpeg"
+         alt="Lumora Logo"
+         class="h-10 w-auto object-contain">
+
+                        </div>
+                        <span class="text-2xl font-heading font-bold">Lumora</span>
+                    </div>
+                    <p class="text-gray-400">Kituri de birou premium pentru productivitate maximă și design personalizat.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-heading font-semibold mb-4">Linkuri Rapide</h4>
+                    <ul id="footer-links" class="space-y-2"></ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-heading font-semibold mb-4">Social Media</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-pink-600 transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-blue-400 transition duration-300">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Lumora SRL. Toate drepturile rezervate. Proiect realizat de echipa DeskLab.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Data Layer - All content in Romanian
+        const navigationItems = [
+            { "label": "Acasă", "href": "#", "icon": "fas fa-home" },
+            { "label": "Despre", "href": "#despre", "icon": "fas fa-info-circle" },
+            { "label": "Produse", "href": "#produse", "icon": "fas fa-box-open" },
+            { "label": "Finanțe", "href": "#finante", "icon": "fas fa-chart-line" },
+            { "label": "SWOT", "href": "#swot", "icon": "fas fa-balance-scale" },
+            { "label": "Contact", "href": "#contact", "icon": "fas fa-envelope" }
+        ];
+
+        const teamMembers = [
+            { "name": "Bălan Denisa", "role": "Director General", "share": "25%", "color": "bg-blue-100 text-blue-800" },
+            { "name": "Voicu Andrei", "role": "Manager Operativ", "share": "25%", "color": "bg-green-100 text-green-800" },
+            { "name": "Dogaru Andra", "role": "Manager Marketing", "share": "25%", "color": "bg-purple-100 text-purple-800" },
+            { "name": "Enache Andrei", "role": "Contabil Șef", "share": "25%", "color": "bg-yellow-100 text-yellow-800" }
+        ];
+
+        const customizationOptions = [
+            "Piele ecologică în multiple culori",
+            "Imprimeuri și design personalizat",
+            "Cusături și detalii premium",
+            "Text personalizat pe cutie",
+            "Culori la alegere pentru componente"
+        ];
+
+        const financialData = [
+            { "year": "Anul I", "income": "991.780 RON", "expenses": "694.840 RON", "profit": "296.940 RON", "clients": "2.280" },
+            { "year": "Anul II", "income": "1.062.072 RON", "expenses": "710.740 RON", "profit": "351.332 RON", "clients": "2.496" },
+            { "year": "Anul III", "income": "1.277.100 RON", "expenses": "783.249 RON", "profit": "493.851 RON", "clients": "3.000" }
+        ];
+
+        const strengths = [
+            "Nișă unică pe piața locală",
+            "Produse personalizate cu legătură emoțională",
+            "Materiale ecologice (plastic reciclat)",
+            "Economisire semnificativă pentru clienți",
+            "Diversificarea ofertei atrage public larg"
+        ];
+
+        const weaknesses = [
+            "Costuri inițiale ridicate",
+            "Dependență de piața locală",
+            "Timp de implementare extins",
+            "Fluctuații ale cererii",
+            "Costuri neprevăzute potențiale"
+        ];
+
+        const footerLinks = [
+            { "label": "Politica de Confidențialitate", "href": "#" },
+            { "label": "Termeni și Condiții", "href": "#" },
+            { "label": "GDPR", "href": "#" },
+            { "label": "Cookie Policy", "href": "#" }
+        ];
+
+        // Reusable Render Functions
+        function renderNavItems(items) {
+            return items.map(item => 
+                `<li><a href="${item.href}" class="text-gray-600 hover:text-primary font-medium transition duration-300 flex items-center"><i class="${item.icon} mr-2"></i>${item.label}</a></li>`
+            ).join("");
+        }
+
+        function renderTeamMembers(items) {
+            return items.map(member => 
+                `<div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                    <div class="w-16 h-16 ${member.color} rounded-full flex items-center justify-center mx-auto mb-3 font-bold text-xl">${member.name.charAt(0)}</div>
+                    <h4 class="font-semibold">${member.name}</h4>
+                    <p class="text-sm text-gray-600">${member.role}</p>
+                    <p class="text-xs text-primary font-semibold mt-1">${member.share} capital social</p>
+                </div>`
+            ).join("");
+        }
+
+        function renderCustomizationList(items) {
+            return items.map(item => 
+                `<li class="flex items-start">
+                    <i class="fas fa-palette text-accent mt-1 mr-3"></i>
+                    <span>${item}</span>
+                </li>`
+            ).join("");
+        }
+
+        function renderFinancialTable() {
+            const header = `<tr>
+                <th class="py-3 px-4 text-left">Anul</th>
+                <th class="py-3 px-4 text-left">Venituri</th>
+                <th class="py-3 px-4 text-left">Cheltuieli</th>
+                <th class="py-3 px-4 text-left">Profit Net</th>
+                <th class="py-3 px-4 text-left">Clienți</th>
+            </tr>`;
+            
+            const rows = financialData.map(data => 
+                `<tr class="border-b border-gray-200 hover:bg-gray-50">
+                    <td class="py-3 px-4 font-semibold">${data.year}</td>
+                    <td class="py-3 px-4 text-green-600 font-semibold">${data.income}</td>
+                    <td class="py-3 px-4 text-red-600">${data.expenses}</td>
+                    <td class="py-3 px-4 text-primary font-bold">${data.profit}</td>
+                    <td class="py-3 px-4">${data.clients}</td>
+                </tr>`
+            ).join("");
+            
+            return { header, rows };
+        }
+
+        function renderListItems(items, icon = "fas fa-check") {
+            return items.map(item => 
+                `<li class="flex items-start">
+                    <i class="${icon} mt-1 mr-3"></i>
+                    <span>${item}</span>
+                </li>`
+            ).join("");
+        }
+
+        function renderFooterLinks(items) {
+            return items.map(item => 
+                `<li><a href="${item.href}" class="text-gray-400 hover:text-white transition duration-300">${item.label}</a></li>`
+            ).join("");
+        }
+
+        function renderTeamDetails() {
+            return teamMembers.map(member => 
+                `<div class="bg-white p-4 rounded-lg shadow-sm">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 ${member.color} rounded-full flex items-center justify-center mr-4 font-bold">
+                            ${member.name.charAt(0)}
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">${member.name}</h4>
+                            <p class="text-sm text-gray-600">${member.role}</p>
+                        </div>
+                    </div>
+                </div>`
+            ).join("");
+        }
+
+        // Initialize Page Content
+        document.addEventListener("DOMContentLoaded", function() {
+            // Navigation
+            document.getElementById("nav-list").innerHTML = renderNavItems(navigationItems);
+            document.getElementById("mobile-nav-list").innerHTML = renderNavItems(navigationItems);
+            
+            // Team Section
+            document.getElementById("team-grid").innerHTML = renderTeamMembers(teamMembers);
+            
+            // Customization Options
+            document.getElementById("customization-list").innerHTML = renderCustomizationList(customizationOptions);
+            
+            // Financial Table
+            const financialTable = renderFinancialTable();
+            document.getElementById("financial-header").innerHTML = financialTable.header;
+            document.getElementById("financial-data").innerHTML = financialTable.rows;
+            
+            // SWOT Analysis
+            document.getElementById("strengths-list").innerHTML = renderListItems(strengths, "fas fa-plus-circle text-green-400");
+            document.getElementById("weaknesses-list").innerHTML = renderListItems(weaknesses, "fas fa-minus-circle text-red-400");
+            
+            // Footer
+            document.getElementById("footer-links").innerHTML = renderFooterLinks(footerLinks);
+            
+            // Team Details
+            document.getElementById("team-details").innerHTML = renderTeamDetails();
+            
+            // Mobile Menu Toggle
+            document.getElementById("mobile-menu-button").addEventListener("click", function() {
+                const menu = document.getElementById("mobile-menu");
+                menu.classList.toggle("hidden");
+            });
+            
+            // Smooth Scrolling for Navigation Links
+            document.addEventListener("click", function(event) {
+                const link = event.target.closest("a[href^='#']");
+                if (!link) return;
+                
+                const href = link.getAttribute("href");
+                if (href === "#") return;
+                
+                event.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    // Close mobile menu if open
+                    document.getElementById("mobile-menu").classList.add("hidden");
+                    
+                    // Smooth scroll to target
+                    target.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+                }
+            });
+            
+            // Prevent default behavior for all links
+            document.querySelectorAll("a[href='#']").forEach(link => {
+                link.addEventListener("click", function(e) {
+                    e.preventDefault();
+                });
+            });
+        });
+    </script>
+</body>
+</html>
